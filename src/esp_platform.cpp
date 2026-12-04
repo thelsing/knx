@@ -100,7 +100,6 @@ int EspPlatform::readBytesMultiCast(uint8_t* buffer, uint16_t maxLen)
 bool EspPlatform::sendBytesUniCast(uint32_t addr, uint16_t port, uint8_t* buffer, uint16_t len)
 {
     IPAddress ucastaddr(htonl(addr));
-    println("sendBytesUniCast endPacket fail");
 
     if (_udp.beginPacket(ucastaddr, port) == 1)
     {
